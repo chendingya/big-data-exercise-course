@@ -1,0 +1,43 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
+*.launch
+
+# NetBeans
+nbactions.xml
+nb-configuration.xml
+
+# VS Code
+.vscode/
+
+# Mac OS X
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+
+# Log files
+*.log
+
+# Downloaded files
+downloads/
+
+# Generated files
+generated-sources/
+generated-test-sources/
+
+# Test coverage
+jacoco/
